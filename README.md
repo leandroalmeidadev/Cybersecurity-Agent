@@ -57,9 +57,9 @@ Its workflow includes:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/leandroalmeidadev/dio-agent-security-specialist.git
+git clone https://github.com/leandroalmeidadev/Cybersecurity-Agent.git
 
-cd dio-agent-security-specialist
+cd Cybersecurity-Agent
 ```
 
 ### Run the SQL Injection Laboratory
